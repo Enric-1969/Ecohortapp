@@ -3,7 +3,7 @@ module ecohortapp
 go 1.27.4
 
 require (
-	fyne.io/fyne/v2 v2.8.4
+	fyne.io/fyne/v2 v2.8.5
 	golang.org/x/text v0.45.0
 	modernc.org/sqlite v1.64.0
 )
